@@ -1,0 +1,6 @@
+node_modules/
+data/medquiz.db
+data/medquiz.db-shm
+data/medquiz.db-wal
+*.log
+.DS_Store
